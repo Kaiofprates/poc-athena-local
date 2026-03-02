@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  trino:
+    image: trinodb/trino:435
+    container_name: poc-trino
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./trino-conf/catalog:/etc/trino/catalog
